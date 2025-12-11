@@ -1,0 +1,23 @@
+{
+  "logistic": {
+    "roc_auc": 0.9831624750103012,
+    "pr_auc": 0.7447744851779866,
+    "recall_at_p90": 0.6756756756756757,
+    "operating_precision": 0.8771929824561403,
+    "threshold": 0.9999755278886704
+  },
+  "random_forest": {
+    "roc_auc": 0.962308237444107,
+    "pr_auc": 0.808587013791526,
+    "recall_at_p90": 0.7702702702702703,
+    "operating_precision": 0.8769230769230769,
+    "threshold": 0.14333333333333334
+  },
+  "xgboost": {
+    "roc_auc": 0.983935295755948,
+    "pr_auc": 0.7923854784964738,
+    "recall_at_p90": 0.7432432432432432,
+    "operating_precision": 0.859375,
+    "threshold": 0.48055300116539
+  }
+}

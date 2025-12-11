@@ -1,0 +1,5 @@
+{
+  "roc_auc": null,
+  "pr_auc": null,
+  "note": "Test set contains only one class; ROC-AUC/PR-AUC are undefined."
+}
